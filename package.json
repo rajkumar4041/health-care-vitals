@@ -1,0 +1,65 @@
+{
+  "name": "@health-care/vitals",
+  "version": "0.1.0",
+  "description": "Reusable, presentational React components for rendering patient vital signs — cards, a composable grid section, and a trend chart. Props-driven, no data fetching inside.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "formik": "^2.4.6",
+    "yup": "^1.4.0"
+  },
+  "peerDependencies": {
+    "@mantine/core": ">=6.0.0 <7",
+    "@tabler/icons-react": ">=2",
+    "react": ">=18",
+    "react-dom": ">=18",
+    "recharts": ">=2.10"
+  },
+  "devDependencies": {
+    "@mantine/core": "^6.0.21",
+    "@tabler/icons-react": "^2.47.0",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.14.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.5.0"
+  },
+  "keywords": [
+    "healthcare",
+    "vitals",
+    "vital-signs",
+    "react",
+    "mantine",
+    "recharts",
+    "rpm",
+    "patient-monitoring"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
